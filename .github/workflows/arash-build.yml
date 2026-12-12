@@ -5,7 +5,8 @@ on:
 
 permissions:
   contents: write
-  actions: read
+  actions: write
+  attestations: write
   id-token: write
   packages: read
 
