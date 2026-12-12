@@ -3,6 +3,12 @@ name: ARASH build
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+  actions: read
+  id-token: write
+  packages: read
+
 jobs:
   build:
     uses: ./.github/workflows/build.yml
